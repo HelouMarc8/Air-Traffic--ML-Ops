@@ -15,7 +15,7 @@ dev = [
     "ruff==0.17.7",
 ]
 ml = [
-    "pyspark==4.0.3",
+    "pyspark==4.0.5",
 ]
 dashboard = []
 
